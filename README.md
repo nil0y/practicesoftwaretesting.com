@@ -168,4 +168,4 @@ Hands-on automation project built as part of the **QA Automation Mastery** curri
 | 6 | Enterprise Playwright framework (full architecture) | ⏳ Upcoming |
 | 7 | CI/CD integration | ⏳ Upcoming |
 | 8 | Dockerized automation project | ⏳ Upcoming |
-| 9 | Full production-ready framework (capstone) | ⏳ Upcoming |
+| 9 | Full production-ready framework (capstone) | ⏳ Upcoming | 
