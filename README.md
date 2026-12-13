@@ -125,7 +125,7 @@ Hands-on automation project built as part of the **QA Automation Mastery** curri
 
 ### ⏳ Phase 8 — CI/CD
 - [x] CI/CD Concepts
-- [ ] GitHub Actions I
+- [x] GitHub Actions I
 - [ ] GitHub Actions II
 - [ ] Parallel Jobs & Sharding
 - [ ] Docker I
